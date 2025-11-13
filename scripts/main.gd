@@ -25,14 +25,19 @@ var score: int = 0
 ## Whether the game has been won
 var game_won: bool = false
 
+## Elapsed game time in seconds
+var elapsed_time: float = 0.0
+
 
 func _ready() -> void:
 	_spawn_coins()
 	hud.update_score(score, coin_count)
 
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	if not game_won:
+		elapsed_time += delta
+		hud.update_timer(elapsed_time)
 		_check_collisions()
 
 
@@ -85,6 +90,7 @@ func reset_game() -> void:
 	# Reset score and game state
 	score = 0
 	game_won = false
+	elapsed_time = 0.0
 
 	# Respawn coins
 	_spawn_coins()

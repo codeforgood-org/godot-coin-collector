@@ -13,6 +13,9 @@ extends CanvasLayer
 ## Reference to the restart button
 @onready var restart_button: Button = $RestartButton
 
+## Reference to the timer label
+@onready var timer_label: Label = $TimerLabel
+
 
 func _ready() -> void:
 	# Hide win message and restart button initially
@@ -26,6 +29,15 @@ func _ready() -> void:
 func update_score(score: int, total: int) -> void:
 	if score_label:
 		score_label.text = "Score: %d / %d" % [score, total]
+
+
+## Updates the timer display
+func update_timer(elapsed_time: float) -> void:
+	if timer_label:
+		var minutes = int(elapsed_time) / 60
+		var seconds = int(elapsed_time) % 60
+		var milliseconds = int((elapsed_time - int(elapsed_time)) * 100)
+		timer_label.text = "Time: %02d:%02d.%02d" % [minutes, seconds, milliseconds]
 
 
 ## Shows the win message and restart button

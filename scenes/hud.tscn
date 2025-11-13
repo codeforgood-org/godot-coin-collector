@@ -13,6 +13,14 @@ offset_bottom = 50.0
 theme_override_font_sizes/font_size = 24
 text = "Score: 0 / 10"
 
+[node name="TimerLabel" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 50.0
+offset_right = 250.0
+offset_bottom = 90.0
+theme_override_font_sizes/font_size = 24
+text = "Time: 00:00.00"
+
 [node name="WinLabel" type="Label" parent="."]
 anchors_preset = 8
 anchor_left = 0.5
