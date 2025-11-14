@@ -1,0 +1,15 @@
+[gd_scene load_steps=5 format=3 uid="uid://k9l0m1n2o3p4q"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" uid="uid://bvw1k2p3qm4n5" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" uid="uid://d3e4f5g6h7i8j" path="res://scenes/hud.tscn" id="3_hud"]
+[ext_resource type="PackedScene" uid="uid://y1z2a3b4c5d6e" path="res://scenes/pause_menu.tscn" id="4_pause_menu"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("4_pause_menu")]

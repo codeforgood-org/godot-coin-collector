@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#478cbf" stroke="#1a4d7a" stroke-width="4"/>
+
+  <!-- Coin symbol -->
+  <circle cx="64" cy="64" r="40" fill="#ffd700" stroke="#ffaa00" stroke-width="3"/>
+  <circle cx="64" cy="64" r="30" fill="#ffee77" stroke="#ffaa00" stroke-width="2"/>
+
+  <!-- Dollar sign or coin detail -->
+  <text x="64" y="82" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#cc8800" text-anchor="middle">$</text>
+</svg>
